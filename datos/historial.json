@@ -233,6 +233,12 @@
   "pvp": 39.99,
   "visto": "2026-10-21"
  },
+ "steam:1209970": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 13.49,
+  "pvp": 14.99,
+  "visto": "2026-12-03"
+ },
  "steam:1211020": {
   "fecha_minimo": "2026-10-31",
   "minimo": 16.24,
@@ -839,6 +845,12 @@
   "pvp": 19.5,
   "visto": "2026-11-01"
  },
+ "steam:1647220": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 10.11,
+  "pvp": 13.49,
+  "visto": "2026-12-03"
+ },
  "steam:1649950": {
   "fecha_minimo": "2026-11-30",
   "minimo": 16.24,
@@ -1038,8 +1050,8 @@
   "visto": "2026-10-21"
  },
  "steam:1783560": {
-  "fecha_minimo": "2026-11-01",
-  "minimo": 29.99,
+  "fecha_minimo": "2026-12-03",
+  "minimo": 23.99,
   "pvp": 29.99,
   "visto": "2026-11-01"
  },
@@ -1336,6 +1348,12 @@
   "minimo": 7.55,
   "pvp": 10.79,
   "visto": "2026-10-21"
+ },
+ "steam:1970220": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 7.21,
+  "pvp": 8.49,
+  "visto": "2026-12-03"
  },
  "steam:1970580": {
   "fecha_minimo": "2026-11-28",
@@ -3395,6 +3413,12 @@
   "pvp": 40.99,
   "visto": "2026-10-21"
  },
+ "steam:3224600": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 15.74,
+  "pvp": 17.49,
+  "visto": "2026-12-03"
+ },
  "steam:3228590": {
   "fecha_minimo": "2026-10-21",
   "minimo": 12.49,
@@ -3647,6 +3671,12 @@
   "pvp": 28.49,
   "visto": "2026-10-21"
  },
+ "steam:3561900": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 4.89,
+  "pvp": 4.89,
+  "visto": "2026-12-03"
+ },
  "steam:3569420": {
   "fecha_minimo": "2026-10-21",
   "minimo": 12.99,
@@ -3838,6 +3868,12 @@
   "minimo": 55.99,
   "pvp": 69.99,
   "visto": "2026-10-21"
+ },
+ "steam:3755200": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 9.41,
+  "pvp": 14.49,
+  "visto": "2026-12-03"
  },
  "steam:3755860": {
   "fecha_minimo": "2026-10-21",
@@ -4109,6 +4145,12 @@
   "pvp": 69.99,
   "visto": "2026-10-21"
  },
+ "steam:4110770": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 8.77,
+  "pvp": 9.75,
+  "visto": "2026-12-03"
+ },
  "steam:4113940": {
   "fecha_minimo": "2026-10-21",
   "minimo": 19.99,
@@ -4126,6 +4168,12 @@
   "minimo": 7.0,
   "pvp": 7.0,
   "visto": "2026-10-21"
+ },
+ "steam:4142520": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 8.09,
+  "pvp": 8.99,
+  "visto": "2026-12-03"
  },
  "steam:4147820": {
   "fecha_minimo": "2026-12-02",
@@ -4198,6 +4246,12 @@
   "minimo": 16.39,
   "pvp": 20.49,
   "visto": "2026-10-21"
+ },
+ "steam:4264410": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 5.64,
+  "pvp": 6.8,
+  "visto": "2026-12-03"
  },
  "steam:4285140": {
   "fecha_minimo": "2026-12-02",
@@ -4343,6 +4397,12 @@
   "pvp": 59.99,
   "visto": "2026-11-11"
  },
+ "steam:4567020": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 10.34,
+  "pvp": 11.49,
+  "visto": "2026-12-03"
+ },
  "steam:4572120": {
   "fecha_minimo": "2026-11-06",
   "minimo": 4.79,
@@ -4409,6 +4469,12 @@
   "pvp": 4.99,
   "visto": "2026-10-21"
  },
+ "steam:4714820": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 4.92,
+  "pvp": 6.15,
+  "visto": "2026-12-03"
+ },
  "steam:4733590": {
   "fecha_minimo": "2026-11-03",
   "minimo": 10.12,
@@ -4426,6 +4492,12 @@
   "minimo": 9.26,
   "pvp": 15.29,
   "visto": "2026-11-02"
+ },
+ "steam:4745080": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 4.63,
+  "pvp": 5.79,
+  "visto": "2026-12-03"
  },
  "steam:4764420": {
   "fecha_minimo": "2026-11-02",
@@ -4468,6 +4540,12 @@
   "minimo": 9.36,
   "pvp": 12.49,
   "visto": "2026-12-02"
+ },
+ "steam:4854120": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 11.24,
+  "pvp": 12.49,
+  "visto": "2026-12-03"
  },
  "steam:4863090": {
   "fecha_minimo": "2026-11-02",
@@ -4637,6 +4715,12 @@
   "pvp": 8.99,
   "visto": "2026-11-15"
  },
+ "steam:5188230": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 9.69,
+  "pvp": 9.69,
+  "visto": "2026-12-03"
+ },
  "steam:5201830": {
   "fecha_minimo": "2026-11-02",
   "minimo": 11.24,
@@ -4684,6 +4768,12 @@
   "minimo": 6.23,
   "pvp": 7.79,
   "visto": "2026-12-02"
+ },
+ "steam:5282710": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 4.05,
+  "pvp": 5.79,
+  "visto": "2026-12-03"
  },
  "steam:5283270": {
   "fecha_minimo": "2026-12-02",
@@ -4835,6 +4925,12 @@
   "pvp": 8.99,
   "visto": "2026-11-02"
  },
+ "steam:5501070": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 8.23,
+  "pvp": 9.69,
+  "visto": "2026-12-03"
+ },
  "steam:5517430": {
   "fecha_minimo": "2026-12-02",
   "minimo": 5.21,
@@ -4871,6 +4967,18 @@
   "pvp": 20.99,
   "visto": "2026-12-02"
  },
+ "steam:5575420": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 7.64,
+  "pvp": 8.99,
+  "visto": "2026-12-03"
+ },
+ "steam:5601620": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 0.99,
+  "pvp": 0.99,
+  "visto": "2026-12-03"
+ },
  "steam:571740": {
   "fecha_minimo": "2026-10-21",
   "minimo": 8.99,
@@ -4878,8 +4986,8 @@
   "visto": "2026-10-21"
  },
  "steam:587520": {
-  "fecha_minimo": "2026-12-02",
-  "minimo": 9.75,
+  "fecha_minimo": "2026-12-03",
+  "minimo": 2.43,
   "pvp": 9.75,
   "visto": "2026-12-02"
  },
@@ -6803,6 +6911,12 @@
   "pvp": 14.99,
   "visto": "2026-11-10"
  },
+ "switch:2479149": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 11.99,
+  "pvp": 11.99,
+  "visto": "2026-12-03"
+ },
  "switch:2479472": {
   "fecha_minimo": "2026-11-17",
   "minimo": 8.11,
@@ -6935,6 +7049,12 @@
   "pvp": 7.99,
   "visto": "2026-12-02"
  },
+ "switch:2488773": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 19.99,
+  "pvp": 19.99,
+  "visto": "2026-12-03"
+ },
  "switch:2490369": {
   "fecha_minimo": "2026-11-08",
   "minimo": 2.66,
@@ -6988,6 +7108,18 @@
   "minimo": 14.99,
   "pvp": 14.99,
   "visto": "2026-12-02"
+ },
+ "switch:2496578": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 14.99,
+  "pvp": 14.99,
+  "visto": "2026-12-03"
+ },
+ "switch:2497500": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 9.99,
+  "pvp": 9.99,
+  "visto": "2026-12-03"
  },
  "switch:2498187": {
   "fecha_minimo": "2026-12-02",
@@ -8250,8 +8382,8 @@
   "visto": "2026-11-04"
  },
  "switch:2664882": {
-  "fecha_minimo": "2026-10-21",
-  "minimo": 59.99,
+  "fecha_minimo": "2026-12-03",
+  "minimo": 35.99,
   "pvp": 59.99,
   "visto": "2026-10-21"
  },
@@ -8272,6 +8404,12 @@
   "minimo": 5.99,
   "pvp": 5.99,
   "visto": "2026-10-22"
+ },
+ "switch:2665382": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 29.99,
+  "pvp": 29.99,
+  "visto": "2026-12-03"
  },
  "switch:2665514": {
   "fecha_minimo": "2026-11-15",
@@ -9149,6 +9287,12 @@
   "pvp": 7.99,
   "visto": "2026-11-12"
  },
+ "switch:2705229": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 17.99,
+  "pvp": 29.99,
+  "visto": "2026-12-03"
+ },
  "switch:2705899": {
   "fecha_minimo": "2026-12-02",
   "minimo": 14.99,
@@ -9178,6 +9322,18 @@
   "minimo": 15.74,
   "pvp": 34.99,
   "visto": "2026-12-02"
+ },
+ "switch:2713819": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 29.99,
+  "pvp": 29.99,
+  "visto": "2026-12-03"
+ },
+ "switch:2715065": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 13.99,
+  "pvp": 27.99,
+  "visto": "2026-12-03"
  },
  "switch:2722690": {
   "fecha_minimo": "2026-12-02",
@@ -10680,8 +10836,8 @@
   "visto": "2026-11-01"
  },
  "switch:2941927": {
-  "fecha_minimo": "2026-10-22",
-  "minimo": 6.49,
+  "fecha_minimo": "2026-12-03",
+  "minimo": 5.19,
   "pvp": 12.99,
   "visto": "2026-10-21"
  },
@@ -10858,6 +11014,12 @@
   "minimo": 39.99,
   "pvp": 39.99,
   "visto": "2026-11-01"
+ },
+ "switch:2950387": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 69.99,
+  "pvp": 69.99,
+  "visto": "2026-12-03"
  },
  "switch:2951219": {
   "fecha_minimo": "2026-11-01",
@@ -11483,6 +11645,12 @@
   "pvp": 39.99,
   "visto": "2026-12-02"
  },
+ "switch:3110638": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 39.99,
+  "pvp": 39.99,
+  "visto": "2026-12-03"
+ },
  "switch:3110764": {
   "fecha_minimo": "2026-10-21",
   "minimo": 29.99,
@@ -11548,6 +11716,12 @@
   "minimo": 59.99,
   "pvp": 59.99,
   "visto": "2026-11-05"
+ },
+ "switch:3116255": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 69.99,
+  "pvp": 69.99,
+  "visto": "2026-12-03"
  },
  "switch:3124965": {
   "fecha_minimo": "2026-11-17",
@@ -12317,6 +12491,12 @@
   "pvp": 24.99,
   "visto": "2026-10-21"
  },
+ "switch:3187785": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 59.99,
+  "pvp": 59.99,
+  "visto": "2026-12-03"
+ },
  "switch:3187805": {
   "fecha_minimo": "2026-11-16",
   "minimo": 16.24,
@@ -12328,6 +12508,12 @@
   "minimo": 13.29,
   "pvp": 13.29,
   "visto": "2026-10-21"
+ },
+ "switch:3188000": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 59.99,
+  "pvp": 59.99,
+  "visto": "2026-12-03"
  },
  "switch:3188076": {
   "fecha_minimo": "2026-10-26",
@@ -12412,6 +12598,12 @@
   "minimo": 34.99,
   "pvp": 34.99,
   "visto": "2026-10-21"
+ },
+ "switch:3194265": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 26.99,
+  "pvp": 29.99,
+  "visto": "2026-12-03"
  },
  "switch:3195081": {
   "fecha_minimo": "2026-11-10",
@@ -12845,6 +13037,12 @@
   "pvp": 22.99,
   "visto": "2026-10-22"
  },
+ "switch:3217729": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 17.84,
+  "pvp": 20.99,
+  "visto": "2026-12-03"
+ },
  "switch:3217753": {
   "fecha_minimo": "2026-10-22",
   "minimo": 26.99,
@@ -12976,6 +13174,12 @@
   "minimo": 18.99,
   "pvp": 18.99,
   "visto": "2026-11-14"
+ },
+ "switch:3225158": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 5.19,
+  "pvp": 5.19,
+  "visto": "2026-12-03"
  },
  "switch:3225414": {
   "fecha_minimo": "2026-11-11",
@@ -13343,6 +13547,12 @@
   "pvp": 24.99,
   "visto": "2026-11-11"
  },
+ "switch:3240654": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 16.49,
+  "pvp": 16.49,
+  "visto": "2026-12-03"
+ },
  "switch:3240826": {
   "fecha_minimo": "2026-11-25",
   "minimo": 1.85,
@@ -13379,6 +13589,18 @@
   "pvp": 39.99,
   "visto": "2026-11-30"
  },
+ "switch:3248173": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 35.99,
+  "pvp": 39.99,
+  "visto": "2026-12-03"
+ },
+ "switch:3251065": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 26.09,
+  "pvp": 28.99,
+  "visto": "2026-12-03"
+ },
  "switch:3251976": {
   "fecha_minimo": "2026-11-25",
   "minimo": 12.99,
@@ -13397,6 +13619,12 @@
   "pvp": 14.99,
   "visto": "2026-11-26"
  },
+ "switch:3253304": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 19.99,
+  "pvp": 19.99,
+  "visto": "2026-12-03"
+ },
  "switch:3255745": {
   "fecha_minimo": "2026-11-30",
   "minimo": 6.49,
@@ -13408,6 +13636,30 @@
   "minimo": 6.29,
   "pvp": 6.29,
   "visto": "2026-11-30"
+ },
+ "switch:3258176": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 4.99,
+  "pvp": 4.99,
+  "visto": "2026-12-03"
+ },
+ "switch:3258601": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 2.99,
+  "pvp": 2.99,
+  "visto": "2026-12-03"
+ },
+ "xbox:9MSMZMS1TV65": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 5.19,
+  "pvp": 5.19,
+  "visto": "2026-12-03"
+ },
+ "xbox:9MSTNF9TKQMG": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 59.99,
+  "pvp": 59.99,
+  "visto": "2026-12-03"
  },
  "xbox:9MSTS8GMBR8P": {
   "fecha_minimo": "2026-10-22",
@@ -13570,6 +13822,12 @@
   "minimo": 29.99,
   "pvp": 29.99,
   "visto": "2026-12-02"
+ },
+ "xbox:9MVSQ629T2S8": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 17.99,
+  "pvp": 19.99,
+  "visto": "2026-12-03"
  },
  "xbox:9MVTGWDJD7TP": {
   "fecha_minimo": "2026-12-02",
@@ -14267,11 +14525,23 @@
   "pvp": 0.0,
   "visto": "2026-12-02"
  },
+ "xbox:9N3MT814NTSL": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 14.99,
+  "pvp": 14.99,
+  "visto": "2026-12-03"
+ },
  "xbox:9N3NPM328K2C": {
   "fecha_minimo": "2026-11-04",
   "minimo": 3.99,
   "pvp": 3.99,
   "visto": "2026-11-04"
+ },
+ "xbox:9N3WDBQSFHVF": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 39.99,
+  "pvp": 39.99,
+  "visto": "2026-12-03"
  },
  "xbox:9N3X075GN7V3": {
   "fecha_minimo": "2026-10-22",
@@ -14380,6 +14650,12 @@
   "minimo": 29.99,
   "pvp": 29.99,
   "visto": "2026-11-20"
+ },
+ "xbox:9N57QQZ1FKQP": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 12.99,
+  "pvp": 12.99,
+  "visto": "2026-12-03"
  },
  "xbox:9N5C7M066Z68": {
   "fecha_minimo": "2026-11-01",
@@ -14663,6 +14939,12 @@
   "pvp": 29.99,
   "visto": "2026-11-11"
  },
+ "xbox:9N8P76TLD1G6": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 24.99,
+  "pvp": 24.99,
+  "visto": "2026-12-03"
+ },
  "xbox:9N8PMW7QMD3D": {
   "fecha_minimo": "2026-12-02",
   "minimo": 0.0,
@@ -14830,6 +15112,12 @@
   "minimo": 14.99,
   "pvp": 29.99,
   "visto": "2026-12-02"
+ },
+ "xbox:9N9QP9WZXTK1": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 39.99,
+  "pvp": 39.99,
+  "visto": "2026-12-03"
  },
  "xbox:9N9R7DPKLLLH": {
   "fecha_minimo": "2026-11-18",
@@ -15028,6 +15316,12 @@
   "minimo": 79.99,
   "pvp": 79.99,
   "visto": "2026-10-23"
+ },
+ "xbox:9NCS9NMHBWWF": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 17.49,
+  "pvp": 17.49,
+  "visto": "2026-12-03"
  },
  "xbox:9NCV2Z9X1L3F": {
   "fecha_minimo": "2026-12-02",
@@ -16043,6 +16337,12 @@
   "pvp": 49.99,
   "visto": "2026-10-22"
  },
+ "xbox:9NQLB766X7WD": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 26.99,
+  "pvp": 29.99,
+  "visto": "2026-12-03"
+ },
  "xbox:9NQN84J9S50M": {
   "fecha_minimo": "2026-12-02",
   "minimo": 7.99,
@@ -16362,8 +16662,8 @@
   "visto": "2026-10-22"
  },
  "xbox:9NTK9D44ZZQW": {
-  "fecha_minimo": "2026-10-22",
-  "minimo": 13.99,
+  "fecha_minimo": "2026-12-03",
+  "minimo": 12.24,
   "pvp": 34.99,
   "visto": "2026-10-22"
  },
@@ -16721,6 +17021,12 @@
   "pvp": 9.99,
   "visto": "2026-10-22"
  },
+ "xbox:9NZN23NSPGPV": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 8.99,
+  "pvp": 8.99,
+  "visto": "2026-12-03"
+ },
  "xbox:9NZTCVN4KD3Z": {
   "fecha_minimo": "2026-12-02",
   "minimo": 9.99,
@@ -16882,6 +17188,12 @@
   "minimo": 4.99,
   "pvp": 19.99,
   "visto": "2026-10-22"
+ },
+ "xbox:9P1C08S1LQ2G": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 8.99,
+  "pvp": 8.99,
+  "visto": "2026-12-03"
  },
  "xbox:9P1GN7LSJZXQ": {
   "fecha_minimo": "2026-11-20",
@@ -17465,6 +17777,12 @@
   "pvp": 29.99,
   "visto": "2026-11-01"
  },
+ "xbox:9P71VBRKDB72": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 19.99,
+  "pvp": 19.99,
+  "visto": "2026-12-03"
+ },
  "xbox:9P744GZKTD92": {
   "fecha_minimo": "2026-12-02",
   "minimo": 59.99,
@@ -17596,6 +17914,12 @@
   "minimo": 49.99,
   "pvp": 49.99,
   "visto": "2026-10-22"
+ },
+ "xbox:9P858BX7N341": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 29.99,
+  "pvp": 29.99,
+  "visto": "2026-12-03"
  },
  "xbox:9P861V1542BL": {
   "fecha_minimo": "2026-10-22",
@@ -18041,6 +18365,12 @@
   "pvp": 29.99,
   "visto": "2026-12-02"
  },
+ "xbox:9PDZB0NQNJLX": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 11.99,
+  "pvp": 11.99,
+  "visto": "2026-12-03"
+ },
  "xbox:9PDZMS2P8Q6W": {
   "fecha_minimo": "2026-11-01",
   "minimo": 42.49,
@@ -18485,6 +18815,12 @@
   "pvp": 24.99,
   "visto": "2026-10-22"
  },
+ "xbox:9PK1FLW92XMW": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 3.43,
+  "pvp": 4.29,
+  "visto": "2026-12-03"
+ },
  "xbox:9PK3G146XXVF": {
   "fecha_minimo": "2026-11-23",
   "minimo": 84.99,
@@ -18737,6 +19073,12 @@
   "pvp": 24.99,
   "visto": "2026-10-22"
  },
+ "xbox:9PMJ7PF599TN": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 16.19,
+  "pvp": 17.99,
+  "visto": "2026-12-03"
+ },
  "xbox:9PMM130V8TKM": {
   "fecha_minimo": "2026-11-11",
   "minimo": 8.99,
@@ -18808,6 +19150,12 @@
   "minimo": 9.99,
   "pvp": 49.99,
   "visto": "2026-11-01"
+ },
+ "xbox:9PN8N0XZMLZG": {
+  "fecha_minimo": "2026-12-03",
+  "minimo": 13.99,
+  "pvp": 17.49,
+  "visto": "2026-12-03"
  },
  "xbox:9PNH2HT8JVJM": {
   "fecha_minimo": "2026-11-14",
