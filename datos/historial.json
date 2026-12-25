@@ -7433,6 +7433,12 @@
   "pvp": 9.99,
   "visto": "2026-11-11"
  },
+ "switch:2483477": {
+  "fecha_minimo": "2026-12-25",
+  "minimo": 0.99,
+  "pvp": 7.99,
+  "visto": "2026-12-25"
+ },
  "switch:2484219": {
   "fecha_minimo": "2026-11-01",
   "minimo": 2.65,
@@ -8322,8 +8328,8 @@
   "visto": "2026-10-21"
  },
  "switch:2639618": {
-  "fecha_minimo": "2026-10-21",
-  "minimo": 17.99,
+  "fecha_minimo": "2026-12-25",
+  "minimo": 15.99,
   "pvp": 39.99,
   "visto": "2026-10-21"
  },
@@ -14508,14 +14514,14 @@
   "visto": "2026-12-04"
  },
  "switch:3235006": {
-  "fecha_minimo": "2026-11-27",
-  "minimo": 29.99,
+  "fecha_minimo": "2026-12-25",
+  "minimo": 23.99,
   "pvp": 29.99,
   "visto": "2026-11-27"
  },
  "switch:3235031": {
-  "fecha_minimo": "2026-11-27",
-  "minimo": 29.99,
+  "fecha_minimo": "2026-12-25",
+  "minimo": 23.99,
   "pvp": 29.99,
   "visto": "2026-11-27"
  },
@@ -21156,8 +21162,8 @@
   "visto": "2026-11-12"
  },
  "xbox:9PN2922RQ5VR": {
-  "fecha_minimo": "2026-12-11",
-  "minimo": 14.99,
+  "fecha_minimo": "2026-12-25",
+  "minimo": 2.99,
   "pvp": 14.99,
   "visto": "2026-12-11"
  },
